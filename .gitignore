@@ -1,0 +1,13 @@
+# ide
+.idea
+.vscode
+
+# env
+.env
+credentials.json
+token.json
+
+# custom
+/last_responses
+/short_info
+/registered_events
